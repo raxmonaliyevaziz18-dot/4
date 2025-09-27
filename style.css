@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.a2 {
+    width: 636px;
+    height: 116px;
+    background-color: #311313;
+    color: white;
+    margin: 10px auto;
+    padding-top: 30px;
+    text-align: center;
+    
+}
+
+.a3{
+    background-color: rgb(11, 87, 87);
+    height: 729px;
+    padding: 10px;
+}
+
+.a4{
+    background-color: black;
+    margin-left: 350px;
+    height: 500px;
+    width: 800px;
+    border: solid 8px red;
+    
+}
+
+.a5{
+    color: white;
+    text-align: center;
+    background-color: rgb(0, 255, 170);
+    margin: 50px;
+    padding: 50px;
+}
+
+
+.a13{
+    color: white;
+    background-color: rgb(0, 255, 170);
+    margin: 50px;
+    padding: 40px;
+}
